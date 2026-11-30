@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #313e47;
+  --color-navy-deep: #1f2830;
+  --color-gold: #ffba60;
+  --color-gold-dark: #ffa40d;
+  --color-gold-soft: #fdd59f;
+  --color-ink: #2a2a2a;
+  --color-body: #666e78;
+  --color-mist: #f7f7f7;
+
+  --font-display: var(--font-prata), Georgia, serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-slab: var(--font-roboto-slab), Georgia, serif;
+  --font-sans: var(--font-open-sans), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-body);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 text-xs font-bold uppercase tracking-[0.25em] transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-dark;
+  }
+  .btn-solid {
+    @apply bg-gold text-ink hover:bg-gold-dark;
+  }
+  .btn-outline {
+    @apply border-2 border-gold-dark text-ink hover:bg-gold;
+  }
+  .btn-outline-light {
+    @apply border-2 border-gold text-gold hover:bg-gold hover:text-ink;
+  }
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .prose-body p {
+    @apply mb-4 leading-7;
+  }
+}
