@@ -43,6 +43,7 @@ const jsonLd = {
   faxNumber: "+1-209-772-7201",
   email: site.email,
   image: `${site.url}/images/law-firm-18.jpg`,
+  logo: `${site.url}/images/logo-horizontal.png`,
   areaServed: "California",
   sameAs: [site.social.facebook],
   knowsAbout: practiceAreas.map((p) => p.title),
