@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 /**
- * Header: the square firm logo next to the name.
+ * Header: the firm's crest next to the name.
  * Footer (light): the full horizontal logo with the attorney's name.
  */
 export default function Logo({ light = false }: { light?: boolean }) {
@@ -20,12 +20,12 @@ export default function Logo({ light = false }: { light?: boolean }) {
   return (
     <span className="flex items-center gap-3">
       <Image
-        src="/images/logo-square.png"
+        src="/images/logo-crest.png"
         alt=""
-        width={512}
-        height={512}
+        width={428}
+        height={314}
         priority
-        className="h-14 w-14 sm:h-16 sm:w-16"
+        className="h-12 w-auto brightness-[0.85] sm:h-14"
       />
       <span className="leading-tight">
         <span className="block font-display text-xl tracking-wide text-ink uppercase sm:text-[22px]">
