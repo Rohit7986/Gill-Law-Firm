@@ -2,17 +2,17 @@ import Image from "next/image";
 
 /**
  * Header: the square firm logo next to the name.
- * Footer (light): the full horizontal logo with the attorney's name.
+ * Footer (light): the same square logo, transparent background.
  */
 export default function Logo({ light = false }: { light?: boolean }) {
   if (light) {
     return (
       <Image
-        src="/images/logo-horizontal.png"
-        alt="Gill Law Firm, A Professional Law Corporation. Kamalpreet Gill, Attorney at Law"
-        width={1542}
-        height={524}
-        className="h-auto w-full max-w-[260px]"
+        src="/images/logo-square-transparent.png"
+        alt="Gill Law Firm, A Professional Law Corporation"
+        width={512}
+        height={512}
+        className="h-36 w-36"
       />
     );
   }
