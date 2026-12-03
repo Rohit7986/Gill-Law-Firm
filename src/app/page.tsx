@@ -26,12 +26,12 @@ export default function HomePage() {
         <div className="absolute inset-y-0 left-0 -z-10 hidden w-[10%] bg-navy-deep/60 lg:block" aria-hidden />
         <div className="container-x py-24 text-center">
           <Image
-            src="/images/logo-crest.png"
+            src="/images/logo-square-transparent.png"
             alt=""
-            width={428}
-            height={314}
+            width={512}
+            height={512}
             priority
-            className="mx-auto mb-6 h-24 w-auto sm:h-32"
+            className="mx-auto mb-4 h-36 w-36 sm:h-44 sm:w-44"
           />
           <h1 className="font-display text-5xl text-white sm:text-6xl md:text-7xl">Gill Law Firm</h1>
           <p className="mt-6 text-sm font-bold uppercase tracking-[0.35em] text-white">
